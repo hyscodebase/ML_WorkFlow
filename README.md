@@ -6,8 +6,9 @@
 이 프로젝트는 데이터 직군 종사자의 다양한 속성(경력 수준, 고용 형태, 직무, 거주 국가, 원격근무 비율, 회사 위치, 회사 규모 등)을 바탕으로 **연봉(`salary_in_usd`)을 예측**하는 회귀 문제를 다룹니다. 예시 가이드에는 데이터 전처리, EDA, 가설 검증, 그리고 머신러닝 회귀 모델, PyTorch 기반 MLP 회귀 모델링 흐름이 포함되어 있어, **EDA → 가설 수립 → 모델링 → 성능 개선**의 전체 분석 사이클을 경험하게 하기 좋은 주제입니다. 
 
 ## 2. 제공 파일
-- `ds_salaries.csv` : 데이터 직군 연봉 데이터셋
-- `AIPBLReal (1).ipynb` : 데이터 탐색, 가설 검증, MLP 모델링이 정리된 실습 노트북 
+- [`ds_salaries.csv`](./ds_salaries.csv): 데이터 직군 연봉 데이터셋
+- [`AIPBLReal.ipynb`](./AIPBLReal.ipynb): 데이터 탐색, 가설 검증, MLP 모델링이 정리된 프로젝트 노트북
+- [`Guide_Baseline Code.ipynb`](./Guide_Baseline%20Code.ipynb): 머신러닝 회귀 베이스라인 실습 노트북
 
 ## 3. 데이터셋 한눈에 보기
 현재 제공된 CSV는 **607개 행, 12개 열**로 구성되어 있으며, 결측치는 없는 상태입니다. 연도 분포는 2020년 72건, 2021년 217건, 2022년 318건으로 확인되며, `salary_in_usd`의 평균은 약 112,298달러, 중앙값은 101,570달러, 최댓값은 600,000달러입니다. 직무는 `Data Scientist`, `Data Engineer`, `Data Analyst`가 가장 큰 비중을 차지하고, 원격근무 비율은 100%가 가장 많습니다.
@@ -113,7 +114,9 @@
 ## 13. 주의할 점 및 한계
 현재 데이터는 표본 수가 아주 큰 편은 아니며, 국가·직무·경력별 분포가 불균형할 수 있습니다. 또한 `salary_in_usd`는 환산값이므로 원본 통화와 현지 물가 수준, 세금, 복지 수준까지 충분히 반영하지는 못합니다. 따라서 결과 해석 시 “절대적 급여 기준”보다 “비교 가능한 기준선”으로 활용하는 관점이 중요합니다. 
 
-## 14. 실행 예시 (주피터 노트북을 사용하는 기준이며 코랩 사용 시 위 Guide_Baseline Code.ipynb 다운받아 파일 업로드 하셔도 됩니다. vscode 사용 시 git clone 진행)
+## 14. 실행 예시
+
+Colab에서 실습할 경우 [베이스라인 노트북](./Guide_Baseline%20Code.ipynb)을 내려받아 업로드하세요. VS Code나 Jupyter에서 실습할 경우 저장소를 복제하거나 다운로드하세요.
 ```bash
 pip install pandas numpy scikit-learn matplotlib seaborn torch
 jupyter notebook
